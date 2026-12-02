@@ -1,0 +1,63 @@
+# ---------------------------------------------------------------------------
+# Secrets. Nothing below this line may ever reach GitHub.
+# .env holds the Gmail app password, which grants full mailbox access.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+token.json
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ---------------------------------------------------------------------------
+# Runtime data, regenerated on every run
+# ---------------------------------------------------------------------------
+*.db
+*.sqlite3
+router.db
+
+# ---------------------------------------------------------------------------
+# Large model artefacts.
+# models/classical.joblib (248 KB) IS committed, so the repo runs on clone.
+# A fine-tuned BERT export is ~440 MB and belongs in a release, not in git.
+# ---------------------------------------------------------------------------
+models/bert/
+ckpt/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.h5
+
+# ---------------------------------------------------------------------------
+# Notebooks
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Editors and operating systems
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Report drafts. Keep these out of a public repository until after the defence.
+# ---------------------------------------------------------------------------
+report/drafts/
+*.docx
+!docs/*.docx
